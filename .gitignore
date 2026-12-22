@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.angular/
+.turbo/
+.env
+*.log
+# PDF original, com nome e telefone de servidor. Só o texto limpo é versionado.
+pacotes/corpus/.cache/
+apps/web/test-results/
+apps/web/playwright-report/

@@ -1,0 +1,30 @@
+apiVersion: 1
+groups:
+  - orgId: 1
+    name: uso
+    folder: rag-corretivo
+    interval: 30s
+    rules:
+      - uid: limite-por-minuto
+        title: Muitas respostas 429
+        condition: passou
+        for: 0s
+        noDataState: OK
+        annotations:
+          summary: Mais de 5 respostas 429 em 5 minutos. Alguém está batendo no limite por minuto ou no orçamento do dia.
+        data:
+          - refId: recusas
+            relativeTimeRange: { from: 300, to: 0 }
+            datasourceUid: prometheus
+            model:
+              refId: recusas
+              instant: true
+              expr: sum(increase(http_pedido_segundos_count{status="429"}[5m]))
+          - refId: passou
+            datasourceUid: __expr__
+            model:
+              refId: passou
+              type: threshold
+              expression: recusas
+              conditions:
+                - evaluator: { type: gt, params: [5] }

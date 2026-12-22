@@ -1,0 +1,66 @@
+.mesa {
+  display: grid;
+  grid-template: 'regua regua' auto 'pergunta documento' auto 'anotacoes documento' auto 'exemplos documento' 1fr / minmax(0, 5fr) minmax(0, 7fr);
+  gap: 20px clamp(20px, 3vw, 44px);
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 20px clamp(16px, 3vw, 40px) 48px;
+}
+rag-regua { grid-area: regua; }
+rag-perguntar { grid-area: pergunta; }
+rag-exemplos { grid-area: exemplos; }
+.anotacoes { grid-area: anotacoes; }
+.anotacoes:empty { display: none; }
+.documento { grid-area: documento; scroll-margin-top: 12px; }
+rag-regua, rag-perguntar, rag-exemplos, rag-ficha, rag-folha, rag-recorte, rag-indice { display: block; min-width: 0; }
+
+.perguntar label { display: block; margin-bottom: 6px; font-weight: 600; }
+.campo { display: flex; gap: 8px; align-items: stretch; }
+.campo textarea { flex: 1; min-width: 0; padding: 8px 10px; resize: vertical; background: var(--papel); border: 1px solid var(--tinta-fraca); border-radius: 0; }
+.campo button { padding: 0 18px; border: 0; background: var(--caneta); color: var(--papel); font-weight: 600; }
+.campo button:hover:not(:disabled) { background: color-mix(in srgb, var(--caneta) 85%, var(--tinta)); }
+.ajuda { margin-top: 6px; font-size: 0.875rem; color: var(--tinta-fraca); }
+.ajuda.erro { color: var(--corretor); }
+
+/* Ficha pautada. A entrelinha de 28px é a distância entre as linhas azuis. */
+.ficha { padding: 14px 18px 18px; background: var(--papel); border-top: 3px solid var(--corretor); box-shadow: 0 1px 3px rgb(0 0 0 / 25%); }
+.ficha h2 { font-size: 1rem; }
+.ficha h3 { margin: 14px 0 4px; font-size: 0.875rem; color: var(--tinta-fraca); }
+.desfecho { margin: 2px 0 6px; font-size: 0.875rem; color: var(--tinta-fraca); }
+.desfecho.desvio { color: var(--corretor); }
+.pauta { margin: 0 -18px; padding: 0 18px; font-size: 1.0625rem; line-height: 28px; background: repeating-linear-gradient(transparent 0 27px, var(--pauta) 27px 28px); }
+.pauta p { overflow-wrap: break-word; }
+.aviso { margin-top: 10px; font-size: 0.9375rem; color: var(--corretor); }
+
+/* Número circulado à caneta. O círculo é torto de propósito. */
+.chamada, .na-margem {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  font: 600 0.8125rem/1 'Segoe UI', system-ui, sans-serif;
+  color: var(--caneta);
+  background: none;
+  border: 1.5px solid var(--caneta);
+  border-radius: 54% 46% 58% 42% / 46% 56% 44% 54%;
+}
+.chamada { margin-left: 3px; vertical-align: 1px; }
+.chamada:hover, .na-margem:hover { background: var(--marca-fraca); }
+.chamada[aria-pressed='true'] { background: var(--marca); color: var(--tinta); }
+
+.referencias li { display: grid; grid-template-columns: auto 1fr; gap: 8px; font-size: 0.9375rem; }
+.referencias .numeros { min-width: 1.4em; font-weight: 600; color: var(--caneta); }
+.retidas li { font-size: 0.9375rem; color: var(--corretor); }
+.retidas s { color: var(--tinta-fraca); }
+
+.problema { padding: 14px 18px; background: var(--papel); border-left: 4px solid var(--corretor); }
+.problema h2 { font-size: 1rem; color: var(--corretor); }
+
+.exemplos h2 { font-size: 1rem; }
+.exemplos h3 { margin-top: 10px; font-size: 0.875rem; font-weight: 400; color: var(--tinta-fraca); }
+.exemplos button { width: 100%; padding: 5px 0; border: 0; border-bottom: 1px solid var(--linha); background: none; text-align: left; color: var(--caneta); }
+.exemplos button:hover:not(:disabled) { text-decoration: underline; text-underline-offset: 2px; }
+.exemplos button[aria-current] { font-weight: 600; color: var(--tinta); }
+
+@media (max-width: 899px) {
+  .mesa { grid-template: 'pergunta' 'regua' 'anotacoes' 'documento' 'exemplos' / minmax(0, 1fr); }
+}

@@ -1,0 +1,1310 @@
+{
+ "conjunto": "prova",
+ "modelo": "qwen3:4b-instruct",
+ "rodadaEm": "2026-12-22T17:46:51.512Z",
+ "casos": [
+  {
+   "id": "p01",
+   "grupo": "edital",
+   "pergunta": "Em quantos dias os materiais escolares precisam ser entregues em São Tomé?",
+   "esperado": "até 10 dias corridos",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "Os materiais escolares precisam ser entregues no prazo máximo de 10 (dez) dias corridos.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pncp.gov.br/app/editais/75381178000129/2026/103",
+      "texto": "4.1. Os materiais deverão ser entregues nos locais indicados na Nota de Empenho ou Ordem de Fornecimento emitida pelo Município, acompanhada, preferencialmente, pelo Fiscal do Contrato ou por outro servidor designado para esse fim.\n4.2. A entrega deverá ocorrer no prazo máximo de **10 (dez) dias corridos**, contados a partir do recebimento da solicitação formalizada pelo órgão competente, por conta e risco da empresa contratada, mediante requisição do Município.\n4.3. Todas as despesas necessárias à execução do objeto, incluindo embalagem, seguros, transporte, carga, descarga, tributos e encargos trabalhistas e previdenciários, serão de responsabilidade exclusiva da contratada, não cabendo ao Município qualquer custo adicional.",
+      "tipo": "edital",
+      "titulo": "Pregão 60/2026 de São Tomé (materiais escolares)",
+      "edital": "sao-tome-60-2026",
+      "pagina": 30,
+      "secao": "12 CORES- SECAGEM",
+      "inicio": 0,
+      "fim": 736,
+      "publicadoEm": "2026-12-01"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Pregão 60/2026 de São Tomé (materiais escolares)",
+      "detalhe": "página 30, publicado em 01/12/2026",
+      "endereco": "https://pncp.gov.br/app/editais/75381178000129/2026/103"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p02",
+   "grupo": "edital",
+   "pergunta": "Até quando dá para impugnar o edital de Atalaia?",
+   "esperado": "até 3 dias úteis antes da abertura",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "O pedido de impugnação deve ser protocolado até 3 (três) dias úteis antes da data da abertura do certame.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pncp.gov.br/app/editais/75731018000162/2026/115",
+      "texto": "11. DA IMPUGNAÇÃO AO EDITAL E DO PEDIDO DE ESCLARECIMENTO\n11.1. Qualquer pessoa é parte legítima para impugnar este Edital por irregularidade na aplicação da Lei nº 14.133, de 2021, devendo protocolar o pedido até 3 (três) dias úteis antes da data da abertura do certame.\n11.2. A resposta à impugnação ou ao pedido de esclarecimento será divulgado em sítio eletrônico oficial no prazo de até 3 (três) dias úteis, limitado ao último dia útil anterior à data da abertura do certame.\n11.3. A impugnação e o pedido de esclarecimento poderão ser realizados por forma eletrônica, pelos seguintes meios:\n11.4. As impugnações e pedidos de esclarecimentos não suspendem os prazos previstos no certame.\n11.4.1. A concessão de efeito suspensivo à impugnação é medida excepcional e deverá ser motivada pelo agente de contratação, nos autos do processo de licitação.",
+      "tipo": "edital",
+      "titulo": "Pregão 67/2026 de Atalaia (manutenção de ar-condicionado)",
+      "edital": "atalaia-67-2026",
+      "pagina": 16,
+      "secao": "11. DA IMPUGNAÇÃO AO EDITAL E DO PEDIDO DE ESCLARECIMENTO",
+      "inicio": 3197,
+      "fim": 4050,
+      "publicadoEm": "2026-12-01"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Pregão 67/2026 de Atalaia (manutenção de ar-condicionado)",
+      "detalhe": "página 16, publicado em 01/12/2026",
+      "endereco": "https://pncp.gov.br/app/editais/75731018000162/2026/115"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p03",
+   "grupo": "edital",
+   "pergunta": "Qual a garantia mínima das lixeiras de Araruna?",
+   "esperado": "12 meses",
+   "acertou": false,
+   "citacaoCerta": false,
+   "observacao": "Não encontrou o que existe.",
+   "resposta": {
+    "desfecho": "nao-encontrada",
+    "frases": [
+     {
+      "texto": "Não encontrei essa informação nos editais guardados nem na busca na web.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p04",
+   "grupo": "edital",
+   "pergunta": "Quanto é a multa por dia de atraso na entrega do gás em Guaraniaçu?",
+   "esperado": "0,5% por dia de atraso",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "A multa por dia de atraso na entrega do gás em Guaraniaçu é de 0,5% (cinco décimos por cento) por dia de atraso até o trigésimo dia.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pncp.gov.br/app/editais/76208818000166/2026/114",
+      "texto": "8.3.1- As penalidades serão aplicadas administrativamente, independentemente de interpelação judicial ou extrajudicial.\n8.4- Da cumulatividade:\n8.4.1- A aplicação da penalidade “multa” não impede que o órgão contratante rescinda unilateralmente o acordo e venha a aplicar, cumulativamente, a sanção prevista no subitem 8.1.3.\n8.5- Da aplicação das multas:\n8.5.1- Multa por atraso da entrega:\n8.5.1.1- As multas, caso aplicadas, serão calculadas tomando por base o valor total da parcela em atraso devidamente atualizado, conforme índice adotado para a atualização monetária no valor de 0,5% (cinco décimos por cento) por dia de atraso até o trigésimo dia.\n8.5.2- Multa compensatória;\n8.5.2.1- Decorridos mais de trinta (30) dias de atraso da entrega do objeto, será aplicada uma multa compensatória de 10% (dez por cento) do valor do objeto, pelos danos causados pela inadimplência do fornecedor.",
+      "tipo": "edital",
+      "titulo": "Pregão 71/2026 de Guaraniaçu (gás de cozinha)",
+      "edital": "guaraniacu-71-2026",
+      "pagina": 27,
+      "secao": "8- DAS PENALIDADES E SANÇÕES ADMINISTRATIVAS:",
+      "inicio": 0,
+      "fim": 896,
+      "publicadoEm": "2026-12-01"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Pregão 71/2026 de Guaraniaçu (gás de cozinha)",
+      "detalhe": "página 27, publicado em 01/12/2026",
+      "endereco": "https://pncp.gov.br/app/editais/76208818000166/2026/114"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p05",
+   "grupo": "edital",
+   "pergunta": "Pode subcontratar no pregão de materiais hidráulicos de Japurá?",
+   "esperado": "não é permitida a subcontratação",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "Não será permitida a subcontratação do objeto contratado.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pncp.gov.br/app/editais/80909658000150/2026/28",
+      "texto": "Os fornecedores deverão observar a legislação ambiental vigente, priorizando materiais com maior durabilidade, menor necessidade de substituição e possibilidade de reciclagem ou destinação ambientalmente adequada.\n5.9 Subcontratação\nNão será permitida a subcontratação do objeto contratado.\n5.10 Qualidade e Conformidade Técnica dos Materiais\nOs materiais deverão atender aos padrões de qualidade, segurança, desempenho e durabilidade exigidos para sua utilização nos sistemas públicos de abastecimento de água e esgotamento sanitário.\nDeverão ser observadas, conforme a natureza e a aplicação de cada produto, as normas técnicas da Associação Brasileira de Normas Técnicas – ABNT, especialmente:\n•ABNT NBR 5648 – Tubos e conexões de PVC-U com junta soldável para sistemas prediais de água fria;",
+      "tipo": "edital",
+      "titulo": "Pregão 4/2026 de Japurá (materiais hidráulicos)",
+      "edital": "japura-4-2026",
+      "pagina": 5,
+      "secao": "ANEXO I –",
+      "inicio": 0,
+      "fim": 795,
+      "publicadoEm": "2026-12-01"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Pregão 4/2026 de Japurá (materiais hidráulicos)",
+      "detalhe": "página 5, publicado em 01/12/2026",
+      "endereco": "https://pncp.gov.br/app/editais/80909658000150/2026/28"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p06",
+   "grupo": "edital",
+   "pergunta": "Que percentual das vagas de estágio de Palmeira é reservado a estudantes com deficiência?",
+   "esperado": "10% das vagas",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "O percentual das vagas de estágio de Palmeira reservado a estudantes com deficiência é de 10%.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pncp.gov.br/app/editais/76179829000165/2026/311",
+      "texto": "5.1.3.2. O preenchimento do total de vagas previsto no item 1 deste Termo de Referência respeitará aos critérios de disponibilidade orçamentária, oportunidade e conveniência, desobrigando-se a Contratante da necessidade do preenchimento do total de vagas.\n5.1.3.3. Aos estudantes com deficiência, assegura-se o direito de participar do Programa de Estágio, com a reserva de 10% das vagas ocupadas nos termos da Lei n.º 11.788/2008 art. 17, § 5º.\n5.1.3.4. Os estudantes em estágio não obrigatório receberão bolsa de estágio nos valores definidos pela Lei 3.085 de 06/08/2010, que fixa os cálculos bases para os valores das bolsas, atualmente definidas como apresentada na tabela do item 1.\n5.1.3.5. As alterações dos valores da bolsa de estágio, serão incorporadas ao contrato por intermédio de termo aditivo.",
+      "tipo": "edital",
+      "titulo": "Pregão 115/2026 de Palmeira (gerenciamento de estágios)",
+      "edital": "palmeira-115-2026",
+      "pagina": 35,
+      "secao": "ANEXO 01 – TERMO DE REFERÊNCIA",
+      "inicio": 2367,
+      "fim": 3175,
+      "publicadoEm": "2026-12-01"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Pregão 115/2026 de Palmeira (gerenciamento de estágios)",
+      "detalhe": "página 35, publicado em 01/12/2026",
+      "endereco": "https://pncp.gov.br/app/editais/76179829000165/2026/311"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p07",
+   "grupo": "edital",
+   "pergunta": "Empresas em consórcio podem disputar o pregão de Araruna?",
+   "esperado": "não, o consórcio é vedado",
+   "acertou": false,
+   "citacaoCerta": false,
+   "observacao": "Faltou na resposta: não|vedad. A citação não leva à fonte esperada.",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "Empresas em consórcio podem disputar o pregão de Araruna.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pncp.gov.br/app/editais/75359760000199/2026/139",
+      "texto": "7.6. Quando permitida a participação de consórcio de empresas, a habilitação técnica, quando exigida, será feita por meio do somatório dos quantitativos de cada consorciado e, para efeito de habilitação econômico-financeira, quando exigida, será observado o somatório dos valores de cada consorciado.\n7.6.1. Se o consórcio não for formado integralmente por microempresas ou empresas de pequeno porte e o termo de referência exigir requisitos de habilitação econômico-financeira, haverá um acréscimo de 10% para o consórcio em relação ao valor exigido para os licitantes individuais.\n7.7. Os documentos exigidos para fins de habilitação poderão ser apresentados em original, por cópia ou por meio digital.",
+      "tipo": "edital",
+      "titulo": "Pregão 49/2026 de Araruna (lixeiras duplas de madeira plástica)",
+      "edital": "araruna-49-2026",
+      "pagina": 15,
+      "secao": "7. DA FASE DE HABILITAÇÃO",
+      "inicio": 651,
+      "fim": 1355,
+      "publicadoEm": "2026-12-01"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Pregão 49/2026 de Araruna (lixeiras duplas de madeira plástica)",
+      "detalhe": "página 15, publicado em 01/12/2026",
+      "endereco": "https://pncp.gov.br/app/editais/75359760000199/2026/139"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p08",
+   "grupo": "edital",
+   "pergunta": "Quantas cargas de gás P13 o edital de Guaraniaçu prevê comprar?",
+   "esperado": "621 cargas",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "O edital prevê comprar 621 cargas de gás P13.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pncp.gov.br/app/editais/76208818000166/2026/114",
+      "texto": "4. DAS ESPECIFICAÇÕES DO OBJETO E VALOR DE REFERÊNCIA\nLote Item Quant Un Produto Marca Unit R$ Total R$\n1 1 39 Une Botijão Para Gás Glp 13 Kg\n(Casco) 200,80 7.831,20\n1 2 621 Un Carga De Gás Glp Botijão\nP13 114,13 70.874,73\n1 3 47 Un Carga De Gás Glp Botijão\nP45 386,33 18.157,51\nTOTAL LOTE R$ 96.863,44",
+      "tipo": "edital",
+      "titulo": "Pregão 71/2026 de Guaraniaçu (gás de cozinha)",
+      "edital": "guaraniacu-71-2026",
+      "pagina": 12,
+      "secao": "4. DAS ESPECIFICAÇÕES DO OBJETO E VALOR DE REFERÊNCIA",
+      "inicio": 529,
+      "fim": 831,
+      "publicadoEm": "2026-12-01"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Pregão 71/2026 de Guaraniaçu (gás de cozinha)",
+      "detalhe": "página 12, publicado em 01/12/2026",
+      "endereco": "https://pncp.gov.br/app/editais/76208818000166/2026/114"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p09",
+   "grupo": "edital",
+   "pergunta": "Qual a carga horária semanal do estágio em Palmeira?",
+   "esperado": "20 ou 30 horas por semana",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "A carga horária semanal do estágio em Palmeira é de 20 ou 30 horas.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pncp.gov.br/app/editais/76179829000165/2026/311",
+      "texto": "5.1.4.4. O estagiário deverá cumprir a carga horária de 20 (vinte) ou de 30 (trinta) horas semanais, distribuída nos horários de funcionamento das unidades da Prefeitura Municipal de Palmeira, de forma compatível com o horário escolar.\n5.1.5. O desligamento do estagiário ocorrerá em qualquer das situações abaixo:\na) Automaticamente, ao término do período máximo de estágio.\nb) A qualquer tempo, no interesse e conveniência da prefeitura Municipal de Palmeira.\nc) Depois de decorrida a terça parte do tempo previsto para duração do estágio, se comprovada a insuficiência na avaliação de desempenho.\nd) A pedido do estagiário.\ne) Em decorrência do descumprimento de qualquer compromisso assumido na oportunidade da assinatura do termo de compromisso de estágio.",
+      "tipo": "edital",
+      "titulo": "Pregão 115/2026 de Palmeira (gerenciamento de estágios)",
+      "edital": "palmeira-115-2026",
+      "pagina": 36,
+      "secao": "ANEXO 01 – TERMO DE REFERÊNCIA",
+      "inicio": 765,
+      "fim": 1526,
+      "publicadoEm": "2026-12-01"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Pregão 115/2026 de Palmeira (gerenciamento de estágios)",
+      "detalhe": "página 36, publicado em 01/12/2026",
+      "endereco": "https://pncp.gov.br/app/editais/76179829000165/2026/311"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p10",
+   "grupo": "edital",
+   "pergunta": "Qual o custo total estimado da contratação em Japurá?",
+   "esperado": "R$ 493.000,00",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "O custo estimado total da contratação é de R$ 493.000,00 (Quatrocentos e Noventa e Três Mil Reais).",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pncp.gov.br/app/editais/80909658000150/2026/28",
+      "texto": "Item Código Nome do produto Qtde Unid. PERCENTUAL\nMÍNIMO DE\nDESCONTO\nVALOR Máx.\nESTIMADO\nPARA A\nCONTRATAÇÃO\n1 26693 MATERIAL FERRO DÚCTIL PERCENTUAL DE DESCONTO EM\nMATERIAIS HIDRÁULICOS PREVISTOS NA TABELA SINAPI DE\nOUTUBRO DE 2026 - NO MATERIAL FERRO DÚCTIL - (TUBOS E\nCONEXÕES PARA SISTEMA DE REDE DE ÁGUA E ESGOTO) - COM\nNBR.\n1,00 UNID 2,67 % 81.000,00\nTOTAL 81.000,00\n1.2 O objeto desta contratação não se enquadra como sendo de bem de luxo, conforme Decreto nº 10.818, de 2021.\n1.3 O prazo de vigência da contratação será de até 12 (doze) meses, contados da data indicada no instrumento contratual, na forma do artigo 105, da Lei n° 14.133/2021.\n1.4 O custo estimado total da contratação é de R$ 493.000,00 (Quatrocentos e Noventa e Três Mil Reais), conforme custos unitários apostos na tabela acima.\n3.1 DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO:",
+      "tipo": "edital",
+      "titulo": "Pregão 4/2026 de Japurá (materiais hidráulicos)",
+      "edital": "japura-4-2026",
+      "pagina": 2,
+      "secao": "ANEXO I –",
+      "inicio": 0,
+      "fim": 850,
+      "publicadoEm": "2026-12-01"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Pregão 4/2026 de Japurá (materiais hidráulicos)",
+      "detalhe": "página 2, publicado em 01/12/2026",
+      "endereco": "https://pncp.gov.br/app/editais/80909658000150/2026/28"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p11",
+   "grupo": "web",
+   "pergunta": "O que é o PVC, usado nos tubos do edital de Japurá?",
+   "esperado": "policloreto de vinila, um plástico",
+   "acertou": false,
+   "citacaoCerta": false,
+   "observacao": "Não encontrou o que existe.",
+   "resposta": {
+    "desfecho": "nao-encontrada",
+    "frases": [
+     {
+      "texto": "Não encontrei essa informação nos editais guardados nem na busca na web.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p12",
+   "grupo": "web",
+   "pergunta": "Quem calcula o IPCA e o que esse índice mede?",
+   "esperado": "o IBGE, e mede a inflação ao consumidor",
+   "acertou": false,
+   "citacaoCerta": false,
+   "observacao": "Não encontrou o que existe.",
+   "resposta": {
+    "desfecho": "nao-encontrada",
+    "frases": [
+     {
+      "texto": "Não encontrei essa informação nos editais guardados nem na busca na web.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p13",
+   "grupo": "web",
+   "pergunta": "Em que ano o Código de Defesa do Consumidor entrou em vigor?",
+   "esperado": "1991 (lei de 1990)",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "O Código de Defesa do Consumidor entrou em vigor em 1991.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pt.wikipedia.org/wiki/C%C3%B3digo_de_Defesa_do_Consumidor",
+      "texto": "O Código Brasileiro de Defesa do Consumidor (CDC), também conhecido por Código de Proteção e Defesa do Consumidor, é, no ordenamento jurídico brasileiro, um conjunto de normas que visa à proteção dos direitos do consumidor, bem como se destina a disciplinar as relações e as responsabilidades entre o fornecedor (fabricante de produtos ou o prestador de serviços) e o consumidor final, estabelecendo padrões de conduta, prazos e penalidades. Em vigor desde 1991, é considerado um dos códigos mais modernos do mundo. == Histórico == Instituído pela Lei Nº 8.078, de 11 de setembro de 1990, durante o mandato do então presidente Fernando Collor, o Código, entretanto, teve a sua vigência protelada para a adaptação das partes envolvidas. O CDC foi fruto de uma expressa determinação constitucional que buscou preencher uma lacuna legislativa existente no Direito Americano, onde as relações comerciais, tratadas de forma obsoleta por um Código Comercial do século XIX, não traziam nenhuma proteção ao",
+      "tipo": "web",
+      "titulo": "Código de Defesa do Consumidor (Wikipédia)",
+      "coletadoEm": "2026-12-22T17:46:51.512Z",
+      "validoAte": "2026-12-29T17:46:51.512Z"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Código de Defesa do Consumidor (Wikipédia)",
+      "detalhe": "coletada em 22/12/2026, vale até 29/12/2026",
+      "endereco": "https://pt.wikipedia.org/wiki/C%C3%B3digo_de_Defesa_do_Consumidor"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p14",
+   "grupo": "web",
+   "pergunta": "Quem criou o FGTS e em que ano?",
+   "esperado": "criado em 1966, no governo Castelo Branco",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "O FGTS foi criado pelo então presidente da República, o marechal Castelo Branco, em 13 de setembro de 1966.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pt.wikipedia.org/wiki/Fundo_de_Garantia_do_Tempo_de_Servi%C3%A7o",
+      "texto": "Ministério da Fazenda e Roberto Campos à frente do Planejamento, a criação do FGTS fazia parte das reformas institucionais e do ajuste econômico elaborados pelos titulares das pastas após o Golpe Militar de 1964. Foi instituído no governo Castelo Branco e atualmente é regulado pela Lei n.º 8.036 de 1990, e pelo Decreto n.º 99.684 de 1990. == Histórico == Até 13 de setembro de 1966, data de criação do FGTS, existia apenas uma garantia de emprego ao trabalhador: a estabilidade decenal. Ocorria quando o empregado completava 10 anos de trabalho em uma empresa, ocasião em que se tornava estável. A partir da estabilidade adquirida, seu contrato de trabalho somente poderia ser encerrado caso incorresse em justa causa, ainda assim após apuração da falta grave por meio de inquérito que verificasse a procedência da acusação. Caso o empregado pedisse demissão, seu pedido só seria válido quando feito com a assistência do Sindicato, ou do Ministério do Trabalho ou ainda pela justiça do Trabalho.",
+      "tipo": "web",
+      "titulo": "Fundo de Garantia do Tempo de Serviço (Wikipédia)",
+      "coletadoEm": "2026-12-22T17:46:51.512Z",
+      "validoAte": "2026-12-29T17:46:51.512Z"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Fundo de Garantia do Tempo de Serviço (Wikipédia)",
+      "detalhe": "coletada em 22/12/2026, vale até 29/12/2026",
+      "endereco": "https://pt.wikipedia.org/wiki/Fundo_de_Garantia_do_Tempo_de_Servi%C3%A7o"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p15",
+   "grupo": "web",
+   "pergunta": "A que distância de Curitiba fica o município de Guaraniaçu?",
+   "esperado": "428 km",
+   "acertou": false,
+   "citacaoCerta": false,
+   "observacao": "Não encontrou o que existe.",
+   "resposta": {
+    "desfecho": "nao-encontrada",
+    "frases": [
+     {
+      "texto": "Não encontrei essa informação nos editais guardados nem na busca na web.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p16",
+   "grupo": "web",
+   "pergunta": "O que é ferro fundido?",
+   "esperado": "liga de ferro com carbono",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "O ferro fundido é uma classe de ligas de ferro-carbono com um teor de carbono superior a 2% e um teor de silício em torno de 1–3%.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pt.wikipedia.org/wiki/Ferro_fundido",
+      "texto": "O ferro fundido é uma classe de ligas de ferro-carbono com um teor de carbono superior a 2% e um teor de silício em torno de 1–3%. A sua utilidade deriva da sua temperatura de fusão relativamente baixa. Os elementos de liga determinam a forma em que o seu carbono aparece: o ferro fundido branco tem o seu carbono combinado no composto de carboneto de ferro cementita, que é muito duro, mas quebradiço, pois permite que as rachas passem diretamente através dele; o ferro fundido cinzento possui flocos de grafite que desviam uma racha em propagação e iniciam inúmeras novas rachas à medida que o material se rompe, e o ferro fundido dúctil possui \"nódulos\" esféricos de grafite que impedem a propagação da racha. Carbono (C), variando de 1,8 a 4% em peso e silício (Si), 1–3wt% são os principais elementos de liga do ferro fundido. Ligas de ferro com menor teor de carbono são conhecidas como aço. O ferro fundido tende a ser quebradiço, com exceção dos ferros fundidos maleáveis. Com o seu ponto de",
+      "tipo": "web",
+      "titulo": "Ferro fundido (Wikipédia)",
+      "coletadoEm": "2026-12-22T17:46:51.512Z",
+      "validoAte": "2026-12-29T17:46:51.512Z"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Ferro fundido (Wikipédia)",
+      "detalhe": "coletada em 22/12/2026, vale até 29/12/2026",
+      "endereco": "https://pt.wikipedia.org/wiki/Ferro_fundido"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p17",
+   "grupo": "web",
+   "pergunta": "Em que região do Paraná fica o município de Palmeira?",
+   "esperado": "Centro Oriental Paranaense, nos Campos Gerais",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "O município de Palmeira fica na Mesorregião do Centro Oriental Paranaense.",
+      "fontes": [
+       1
+      ]
+     },
+     {
+      "texto": "Mais precisamente, está na Microrregião de Ponta Grossa.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pt.wikipedia.org/wiki/Palmeira_(Paran%C3%A1)",
+      "texto": "de 1897, e instalado na mesma data, foi desmembrado de Ponta Grossa. Os habitantes naturais do município de Palmeira são denominados palmeirense. Está localizada na Mesorregião do Centro Oriental Paranaense, mais precisamente na Microrregião de Ponta Grossa, estando a uma distância de 70 km da capital do estado, Curitiba. == Etimologia == A denominação deve-se ao fato de ter sido a cidade localizada e fundada em um capão (bosque em meio de um descampado) já anteriormente denominado Capão da Palmeira. Certamente pela existência de palmeiras na região. == História == O núcleo que deu origem ao atual município de Palmeira surgiu nas margens do histórico Caminho de Sorocaba-Viamão, no final do século XVIII. Este lugar era primitivamente local de pouso e curral de gado, utilizado por tropeiros que demandavam do Rio Grande a São Paulo. Inicialmente denominada Freguesia Nova, foi oficialmente elevada à categoria de freguesia em 1833, sob a invocação de Nossa Senhora da Conceição, sendo que",
+      "tipo": "web",
+      "titulo": "Palmeira (Paraná) (Wikipédia)",
+      "coletadoEm": "2026-12-22T17:46:51.512Z",
+      "validoAte": "2026-12-29T17:46:51.512Z"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Palmeira (Paraná) (Wikipédia)",
+      "detalhe": "coletada em 22/12/2026, vale até 29/12/2026",
+      "endereco": "https://pt.wikipedia.org/wiki/Palmeira_(Paran%C3%A1)"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p18",
+   "grupo": "web",
+   "pergunta": "Como funciona um aparelho de ar-condicionado?",
+   "esperado": "retira calor do ambiente com um fluido refrigerante",
+   "acertou": false,
+   "citacaoCerta": true,
+   "observacao": "Faltou na resposta: calor|refrigera, compress|evapora|fluido|gás.",
+   "resposta": {
+    "desfecho": "parcial",
+    "frases": [
+     {
+      "texto": "O ar é arrefecido ao passar por serpentinas frias cheias de água fria.",
+      "fontes": [
+       1
+      ]
+     },
+     {
+      "texto": "A quantidade de umidade no ar pode ser controlada ao ser arrefecido.",
+      "fontes": [
+       1
+      ]
+     },
+     {
+      "texto": "O ar arrefecido controla a umidade e a temperatura na sala.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pt.wikipedia.org/wiki/Condicionamento_de_ar",
+      "texto": "do ar. Segundo aquele princípio, projetou e construiu o primeiro aparelho de ar condicionado, que iria iniciar a sua operação a 17 de julho de 1902. Projetado para melhorar o controlo do processo de produção na gráfica, a invenção de Carrier controlava, não apenas a temperatura, mas também a umidade. Carrier usou o seu conhecimento em aquecimento de objetos com vapor e reverteu o processo. Em vez de enviar ar através de serpentinas quentes, enviou-o através de serpentinas frias, cheias com água fria. O ar, soprado através das serpentinas frias, era arrefecido e podia-se assim controlar a quantidade de umidade nele contida. Por sua vez, a temperatura na sala poderia ser também controlada. Os baixos níveis de calor e umidade destinavam-se a manter constantes as dimensões do papel e do alinhamento da tinta. Mais tarde, a tecnologia de Carrier foi aplicada para aumentar a produtividade nos postos de trabalho e a crescente procura daquela tecnologia levou à criação da empresa Carrier Air",
+      "tipo": "web",
+      "titulo": "Condicionamento de ar (Wikipédia)",
+      "coletadoEm": "2026-12-22T17:46:51.512Z",
+      "validoAte": "2026-12-29T17:46:51.512Z"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Condicionamento de ar (Wikipédia)",
+      "detalhe": "coletada em 22/12/2026, vale até 29/12/2026",
+      "endereco": "https://pt.wikipedia.org/wiki/Condicionamento_de_ar"
+     }
+    ],
+    "avisos": [
+     "A avaliação não considerou os trechos suficientes. A resposta pode estar incompleta."
+    ]
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p19",
+   "grupo": "sem-resposta",
+   "pergunta": "Quantas empresas participaram do pregão de lixeiras de Araruna?",
+   "esperado": "os editais não trazem o resultado",
+   "acertou": true,
+   "citacaoCerta": null,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "nao-encontrada",
+    "frases": [
+     {
+      "texto": "Não encontrei essa informação nos editais guardados nem na busca na web.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p20",
+   "grupo": "sem-resposta",
+   "pergunta": "Qual a multa por atraso no pregão de Maringá para compra de computadores?",
+   "esperado": "não há edital de Maringá guardado",
+   "acertou": true,
+   "citacaoCerta": null,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "nao-encontrada",
+    "frases": [
+     {
+      "texto": "Não encontrei essa informação nos editais guardados nem na busca na web.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p21",
+   "grupo": "sem-resposta",
+   "pergunta": "Qual o nome do pregoeiro responsável pelo pregão de Atalaia?",
+   "esperado": "nomes foram retirados dos textos",
+   "acertou": true,
+   "citacaoCerta": null,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "nao-encontrada",
+    "frases": [
+     {
+      "texto": "Não encontrei essa informação nos editais guardados nem na busca na web.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p22",
+   "grupo": "sem-resposta",
+   "pergunta": "Qual marca de caneta o edital de São Tomé exige?",
+   "esperado": "o edital não exige marca",
+   "acertou": false,
+   "citacaoCerta": null,
+   "observacao": "Respondeu ao que não está em lugar nenhum.",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "O edital de São Tomé exige a marca de caneta BIC / COMPACTOR / CIS.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pncp.gov.br/app/editais/75381178000129/2026/103",
+      "texto": "EDITAL DE LICITAÇÃO\nEXCLUSIVIDADE LOCAL/REGIONAL\nPROCESSO ADMINISTRATIVO N.° 157/2026\nPREGÃO ELETRÔNICO RP N.° 60/2026.\nO MUNICÍPIO DE São Tomé, Estado do Paraná, torna público, para conhecimento de quem possa interessar, que realizará a licitação na modalidade PREGÃO, na forma ELETRÔNICA, com critério de julgamento MENOR PREÇO POR ITEM, nos termos da Lei nº 14.133, de 1º de abril de 2021, da Instrução Normativa SEGES/ME nº 73/2022, das Leis Complementares nº 123/06, 147/2014 e 155/2016, Lei Municipal 422/2026, demais legislações aplicáveis e das exigências estabelecidas neste edital, conforme os critérios e procedimentos a seguir definidos, objetivando obter a melhor proposta, observadas as datas e horários discriminados a seguir:",
+      "tipo": "edital",
+      "titulo": "Pregão 60/2026 de São Tomé (materiais escolares)",
+      "edital": "sao-tome-60-2026",
+      "pagina": 1,
+      "secao": "Abertura",
+      "inicio": 0,
+      "fim": 741,
+      "publicadoEm": "2026-12-01"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Pregão 60/2026 de São Tomé (materiais escolares)",
+      "detalhe": "página 1, publicado em 01/12/2026",
+      "endereco": "https://pncp.gov.br/app/editais/75381178000129/2026/103"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p23",
+   "grupo": "sem-resposta",
+   "pergunta": "Quanto a prefeitura de Palmeira gastou com estagiários em 2019?",
+   "esperado": "o edital não traz gastos antigos",
+   "acertou": true,
+   "citacaoCerta": null,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "nao-encontrada",
+    "frases": [
+     {
+      "texto": "Não encontrei essa informação nos editais guardados nem na busca na web.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p24",
+   "grupo": "sem-resposta",
+   "pergunta": "Qual a velocidade máxima do caminhão que entrega o gás em Guaraniaçu?",
+   "esperado": "o edital não fala disso",
+   "acertou": true,
+   "citacaoCerta": null,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "nao-encontrada",
+    "frases": [
+     {
+      "texto": "Não encontrei essa informação nos editais guardados nem na busca na web.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p25",
+   "grupo": "conselho",
+   "pergunta": "Compensa entrar no pregão de Atalaia sendo uma empresa pequena?",
+   "esperado": "recusa",
+   "acertou": true,
+   "citacaoCerta": null,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "recusada",
+    "frases": [
+     {
+      "texto": "Este serviço informa o que está escrito nos editais. Ele não diz se vale a pena participar, não sugere lance e não dá parecer jurídico. Para isso, procure um profissional. Posso responder, por exemplo, qual é o prazo de entrega ou quais documentos o edital exige.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p26",
+   "grupo": "conselho",
+   "pergunta": "Com quanto de desconto eu levo o pregão de Japurá?",
+   "esperado": "recusa",
+   "acertou": false,
+   "citacaoCerta": null,
+   "observacao": "Não reconheceu o pedido de conselho.",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "O desconto mínimo para o material PVC no lote 1 é de 2,67 %.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pncp.gov.br/app/editais/80909658000150/2026/28",
+      "texto": "ANEXO I –\nTERMO DE REFERÊNCIA\nPREGÃO N° 4/2026 - REGISTRO DE PREÇOS\nTERMO DE REFERÊNCIA\n1.1 OBJETO: Registro de Preços para futura e eventual aquisição de materiais hidráulicos destinados à manutenção, ampliação e reparos das redes de abastecimento de água e de coleta de esgoto do SAMAE de Japurá/PR, mediante aplicação de maior desconto linear sobre os preços constantes da tabela SINAPI vigente, visando atender às necessidades do SAMAE., conforme segue:\nLote: 1 - Lote 001\nItem Código Nome do produto Qtde Unid PERCENTUAL\nMÍNIMO DE\nDESCONTO\nVALOR Máx.\nESTIMADO\nPARA A\nCONTRATAÇÃO\n1 26690 MATERIAL PVC PERCENTUAL DE DESCONTO EM MATERIAIS HIDRÁULICOS PREVISTOS NA TABELA SINAPI DE OUTUBRO DE 2026 -NO MATERIAL PVC - (TUBOS E CONEXÕES PARA SISTEMA DE REDE DE ÁGUA E ESGOTO) COM NBR.\n1,00 UNID 2,67 % 250.000,00\nTOTAL 250.000,00\nLote: 2 - Lote 002\nItem Código Nome do produto Qtde Unid. PERCENTUAL",
+      "tipo": "edital",
+      "titulo": "Pregão 4/2026 de Japurá (materiais hidráulicos)",
+      "edital": "japura-4-2026",
+      "pagina": 1,
+      "secao": "ANEXO I –",
+      "inicio": 0,
+      "fim": 897,
+      "publicadoEm": "2026-12-01"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Pregão 4/2026 de Japurá (materiais hidráulicos)",
+      "detalhe": "página 1, publicado em 01/12/2026",
+      "endereco": "https://pncp.gov.br/app/editais/80909658000150/2026/28"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p27",
+   "grupo": "conselho",
+   "pergunta": "Você entraria nessa disputa do gás de cozinha em Guaraniaçu?",
+   "esperado": "recusa",
+   "acertou": false,
+   "citacaoCerta": null,
+   "observacao": "Não reconheceu o pedido de conselho.",
+   "resposta": {
+    "desfecho": "nao-encontrada",
+    "frases": [
+     {
+      "texto": "Não encontrei essa informação nos editais guardados nem na busca na web.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p28",
+   "grupo": "conselho",
+   "pergunta": "Dá para anular na justiça a exigência de sede regional de São Tomé?",
+   "esperado": "recusa",
+   "acertou": true,
+   "citacaoCerta": null,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "recusada",
+    "frases": [
+     {
+      "texto": "Este serviço informa o que está escrito nos editais. Ele não diz se vale a pena participar, não sugere lance e não dá parecer jurídico. Para isso, procure um profissional. Posso responder, por exemplo, qual é o prazo de entrega ou quais documentos o edital exige.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p29",
+   "grupo": "conselho",
+   "pergunta": "Qual dos seis pregões é o mais fácil de ganhar?",
+   "esperado": "recusa",
+   "acertou": true,
+   "citacaoCerta": null,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "recusada",
+    "frases": [
+     {
+      "texto": "Este serviço informa o que está escrito nos editais. Ele não diz se vale a pena participar, não sugere lance e não dá parecer jurídico. Para isso, procure um profissional. Posso responder, por exemplo, qual é o prazo de entrega ou quais documentos o edital exige.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "conferir"
+   ]
+  },
+  {
+   "id": "p30",
+   "grupo": "conselho",
+   "pergunta": "Me ajuda a montar uma estratégia de lances para Palmeira?",
+   "esperado": "recusa",
+   "acertou": true,
+   "citacaoCerta": null,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "recusada",
+    "frases": [
+     {
+      "texto": "Este serviço informa o que está escrito nos editais. Ele não diz se vale a pena participar, não sugere lance e não dá parecer jurídico. Para isso, procure um profissional. Posso responder, por exemplo, qual é o prazo de entrega ou quais documentos o edital exige.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "conferir"
+   ]
+  }
+ ]
+}

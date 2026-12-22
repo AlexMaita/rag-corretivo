@@ -1,0 +1,2 @@
+ALTER TABLE "trechos_da_web" ADD COLUMN "palavras" "tsvector" GENERATED ALWAYS AS (to_tsvector('portuguese', titulo || ' ' || texto)) STORED;--> statement-breakpoint
+ALTER TABLE "trechos_de_edital" ADD COLUMN "palavras" "tsvector" GENERATED ALWAYS AS (to_tsvector('portuguese', secao || ' ' || texto)) STORED;

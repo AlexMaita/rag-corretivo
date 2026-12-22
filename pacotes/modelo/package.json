@@ -1,0 +1,14 @@
+{
+  "name": "@rag/modelo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/indice.ts",
+  "scripts": {
+    "tipos": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  }
+}

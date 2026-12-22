@@ -1,0 +1,47 @@
+name: testes
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+env:
+  TURBO_TELEMETRY_DISABLED: 1
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run tipos
+      - run: npm test
+      - run: npm run build
+      # Repete as gravações: o placar do README tem de sair igual, sem modelo e sem rede.
+      - run: npm run avaliar -- prova
+      # O Chrome já vem instalado na máquina do GitHub.
+      - run: npm run e2e
+
+  integracao:
+    runs-on: ubuntu-latest
+    services:
+      banco:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: rag
+          POSTGRES_PASSWORD: senha-local
+          POSTGRES_DB: rag
+        ports: ['5443:5432']
+        options: --health-cmd "pg_isready -U rag" --health-interval 2s --health-retries 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run test:integracao

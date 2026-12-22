@@ -1,0 +1,9 @@
+**/node_modules
+**/dist
+**/.angular
+**/.turbo
+**/.cache
+.git
+.env
+docs
+observabilidade

@@ -1,0 +1,48 @@
+/* Folha do edital. A margem esquerda larga recebe os números das citações. */
+.folha { display: flex; flex-direction: column; background: var(--papel); box-shadow: 0 1px 4px rgb(0 0 0 / 30%); font-family: var(--letra-do-edital); }
+.folha header { padding: 16px 28px 10px 60px; border-bottom: 1px solid var(--linha); }
+.folha h2 { font-size: 1.1875rem; }
+.folha header p { font-size: 0.9375rem; color: var(--tinta-fraca); }
+.virar { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 6px 28px 6px 60px; font-size: 0.9375rem; border-bottom: 1px solid var(--linha); }
+.virar button { padding: 3px 10px; background: none; border: 1px solid var(--linha); }
+.virar button:hover:not(:disabled) { border-color: var(--tinta); }
+.folha .texto { position: relative; overflow: auto; padding: 20px 28px 40px 60px; font-size: 1.0625rem; line-height: 1.5; }
+.folha .texto p { margin-bottom: 9px; text-align: justify; hyphens: auto; overflow-wrap: anywhere; }
+.folha mark { color: inherit; background: var(--marca-fraca); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.folha mark.aberta { background: var(--marca); }
+.na-margem { position: absolute; left: 20px; background: var(--papel); }
+.folha .esperando { color: var(--tinta-fraca); }
+
+@media (min-width: 900px) {
+  .documento { align-self: start; position: sticky; top: 12px; }
+  .folha { max-height: calc(100vh - 24px); }
+  /* Papel em branco no fim: sem ele, trecho do pé da página ficaria preso embaixo, fora da tela. */
+  .folha .texto { padding-bottom: 50vh; }
+}
+@media (max-width: 899px) {
+  .folha .texto { max-height: 75vh; padding: 14px 16px 24px 48px; }
+  .folha header, .virar { padding-left: 16px; padding-right: 16px; }
+  .folha .texto p { text-align: left; }
+  .na-margem { left: 12px; }
+}
+
+/* Recorte da web: papel de outra cor, borda de tesoura e fita adesiva. */
+.recorte {
+  --dente: 14px;
+  position: relative;
+  margin-top: 12px;
+  padding: 34px 32px 36px;
+  background: light-dark(#eceae3, #2c2b27);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--dente)), 92% 100%, 81% calc(100% - 9px), 70% 100%, 58% calc(100% - 11px), 47% 100%, 35% calc(100% - 8px), 23% 100%, 11% calc(100% - 12px), 0 100%);
+}
+.recorte::before { content: ''; position: absolute; top: 0; left: 50%; width: 120px; height: 20px; margin-left: -60px; background: light-dark(rgb(196 178 120 / 55%), rgb(160 146 98 / 45%)); }
+.recorte .origem { font-size: 0.875rem; color: var(--tinta-fraca); }
+.recorte h2 { margin: 2px 0 10px; font-size: 1.25rem; }
+.recorte blockquote { white-space: pre-line; font-size: 1.0625rem; line-height: 1.6; max-width: 72ch; overflow-wrap: break-word; }
+.recorte .prazo { margin-top: 14px; padding-top: 8px; border-top: 1px dashed var(--tinta-fraca); font-size: 0.9375rem; }
+
+.indice { padding: 22px 28px 28px; background: var(--papel); box-shadow: 0 1px 4px rgb(0 0 0 / 30%); font-family: var(--letra-do-edital); }
+.indice h2 { font-size: 1.375rem; }
+.indice > p { color: var(--tinta-fraca); }
+.indice li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 20px; padding: 10px 0; border-bottom: 1px solid var(--linha); font-size: 1.0625rem; }
+.indice li span:last-child { grid-column: 1 / -1; font-size: 0.9375rem; color: var(--tinta-fraca); }

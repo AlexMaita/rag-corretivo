@@ -1,0 +1,6 @@
+/* Os estilos ficam em arquivo, e não nos componentes, porque a CSP da API não aceita <style> criado pela página. */
+@import './estilos/base.css';
+@import './estilos/regua.css';
+@import './estilos/leitura.css';
+@import './estilos/documento.css';
+@import './estilos/avaliacao.css';

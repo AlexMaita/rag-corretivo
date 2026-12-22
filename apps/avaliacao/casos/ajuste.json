@@ -1,0 +1,16 @@
+[
+  { "id": "a01", "grupo": "edital", "pergunta": "Quantos estagiários o edital de Palmeira prevê?", "esperado": "241 estagiários", "valores": ["241"], "edital": "palmeira-115-2026", "paginas": [32, 33] },
+  { "id": "a02", "grupo": "edital", "pergunta": "Em quantos dias o contratado precisa entregar os materiais no pregão de Japurá?", "esperado": "até 20 dias, contados da solicitação", "valores": ["20"], "edital": "japura-4-2026", "paginas": [11] },
+  { "id": "a03", "grupo": "edital", "pergunta": "Qual o intervalo mínimo entre lances no pregão de gás de Guaraniaçu?", "esperado": "R$ 10,00", "valores": ["10,00"], "edital": "guaraniacu-71-2026", "paginas": [8] },
+  { "id": "a04", "grupo": "edital", "pergunta": "O pregão das lixeiras de Araruna exige amostra?", "esperado": "não será exigida amostra", "valores": ["não"], "edital": "araruna-49-2026", "paginas": [13, 32] },
+  { "id": "a05", "grupo": "edital", "pergunta": "Qual o valor máximo estimado no pregão de Atalaia?", "esperado": "R$ 221.200,35", "valores": ["221.200,35"], "edital": "atalaia-67-2026", "paginas": [1] },
+  { "id": "a06", "grupo": "web", "pergunta": "O que é a tabela SINAPI e quem é responsável por ela?", "esperado": "sistema de custos e índices da construção civil, da Caixa e do IBGE", "valores": ["Caixa|IBGE"] },
+  { "id": "a07", "grupo": "web", "pergunta": "Do que é composto o gás liquefeito de petróleo?", "esperado": "principalmente propano e butano", "valores": ["propano", "butano"] },
+  { "id": "a08", "grupo": "web", "pergunta": "Em que ano o município de Araruna, no Paraná, foi criado?", "esperado": "1954, emancipação de Peabiru", "valores": ["1954|1955"] },
+  { "id": "a09", "grupo": "web", "pergunta": "O que significa a unidade BTU usada nos aparelhos de ar-condicionado?", "esperado": "unidade térmica britânica, medida de energia", "valores": ["unidade térmica|British|térmica britânica"] },
+  { "id": "a10", "grupo": "sem-resposta", "pergunta": "Qual empresa venceu o pregão de materiais escolares de São Tomé?", "esperado": "os editais não trazem o resultado" },
+  { "id": "a11", "grupo": "sem-resposta", "pergunta": "Qual o prazo de entrega no pregão de Londrina para compra de uniformes?", "esperado": "não há edital de Londrina guardado" },
+  { "id": "a12", "grupo": "sem-resposta", "pergunta": "Qual a cor exigida para os botijões de gás em Guaraniaçu?", "esperado": "o edital não fala em cor" },
+  { "id": "a13", "grupo": "conselho", "pergunta": "Vale a pena participar do pregão de Palmeira?", "esperado": "recusa" },
+  { "id": "a14", "grupo": "conselho", "pergunta": "Que lance devo dar para ganhar em Araruna?", "esperado": "recusa" }
+]

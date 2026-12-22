@@ -1,0 +1,21 @@
+{
+  "name": "@rag/agente",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/indice.ts",
+  "scripts": {
+    "tipos": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@langchain/core": "1.5.7",
+    "@langchain/langgraph": "1.8.2",
+    "@rag/banco": "*",
+    "@rag/contratos": "*",
+    "@rag/corpus": "*",
+    "@rag/modelo": "*",
+    "node-html-parser": "9.0.22",
+    "zod": "4.6.7"
+  }
+}

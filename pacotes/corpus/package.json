@@ -1,0 +1,16 @@
+{
+  "name": "@rag/corpus",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/indice.ts",
+  "scripts": {
+    "tipos": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@rag/modelo": "*",
+    "unpdf": "3.1.0",
+    "zod": "4.6.7"
+  }
+}

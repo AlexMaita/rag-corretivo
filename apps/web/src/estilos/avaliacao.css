@@ -1,0 +1,39 @@
+/* Prova corrigida: folha branca, visto azul e correção em vermelho. */
+.prova { max-width: 1000px; margin: 20px auto 48px; padding: clamp(18px, 3vw, 36px); background: var(--papel); box-shadow: 0 1px 4px rgb(0 0 0 / 30%); }
+.prova h1 { font: 700 1.75rem/1.2 var(--letra-do-edital); }
+.prova > p { max-width: 78ch; margin-top: 8px; }
+.prova table { width: 100%; margin: 20px 0; border-collapse: collapse; }
+.prova th, .prova td { padding: 8px 12px 8px 0; border-bottom: 1px solid var(--linha); text-align: left; vertical-align: baseline; font-variant-numeric: tabular-nums; }
+.prova thead th { font-size: 0.875rem; font-weight: 400; color: var(--tinta-fraca); }
+.vistos { display: flex; flex-wrap: wrap; gap: 2px; }
+.vistos a { width: 26px; height: 26px; text-align: center; line-height: 26px; font-weight: 700; text-decoration: none; }
+.vistos a:hover { background: var(--marca-fraca); }
+.vistos .errado { color: var(--corretor); }
+
+.filtro { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.filtro legend { float: left; margin-right: 4px; font-weight: 600; }
+.filtro input { accent-color: var(--caneta); }
+
+.questoes > li { position: relative; padding: 16px 0 16px 92px; border-bottom: 1px solid var(--linha); scroll-margin-top: 8px; }
+.questoes h2 { font: 700 1.125rem/1.35 var(--letra-do-edital); }
+.correcao { position: absolute; left: 0; width: 76px; font-size: 0.875rem; line-height: 1.2; color: var(--caneta); text-align: center; }
+.correcao span { display: block; font-size: 1.75rem; line-height: 1; }
+.errada .correcao, .questoes .nota { color: var(--corretor); }
+.questoes dl { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 3px 12px; margin-top: 6px; font-size: 0.9375rem; }
+.questoes dt { color: var(--tinta-fraca); }
+.questoes .citou { display: block; }
+
+@media (max-width: 699px) {
+  .prova table, .prova tbody { display: block; }
+  .prova thead { display: none; }
+  .prova tr { display: grid; grid-template-columns: 1fr auto; border-bottom: 1px solid var(--linha); padding: 6px 0; }
+  .prova th, .prova td { padding: 1px 0; border: 0; }
+  .prova td:nth-child(3)::before { content: 'Citação certa: '; }
+  .prova td:nth-child(3) { font-size: 0.875rem; color: var(--tinta-fraca); }
+  .prova td:nth-child(4) { grid-column: 1 / -1; }
+  .questoes > li { padding-left: 0; }
+  .correcao { position: static; width: auto; text-align: left; }
+  .correcao span { display: inline; font-size: 1.125rem; }
+  .questoes dl { grid-template-columns: 1fr; gap: 0; }
+  .questoes dd { margin-bottom: 6px; }
+}

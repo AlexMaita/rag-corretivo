@@ -1,0 +1,77 @@
+# docker compose up --build                             banco e API, com a tela em http://127.0.0.1:4221
+# docker compose up banco                               só o banco, para o teste de integração
+# docker compose --profile observabilidade up --build   soma o Prometheus (4222) e o Grafana (4223)
+name: rag-corretivo
+
+services:
+  banco:
+    image: pgvector/pgvector:pg16
+    container_name: rag-corretivo-banco
+    environment:
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: senha-local
+      POSTGRES_DB: rag
+    ports: ['127.0.0.1:5443:5432']
+    volumes: ['rag-corretivo-banco:/var/lib/postgresql/data']
+    mem_limit: 256m
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-U', 'rag', '-d', 'rag', '-h', '127.0.0.1']
+      interval: 2s
+      retries: 30
+
+  api:
+    build: .
+    image: rag-corretivo-api
+    container_name: rag-corretivo-api
+    environment:
+      BANCO_URL: postgres://rag:senha-local@banco:5432/rag
+      # Dentro do container a API escuta em todas as interfaces. A linha ports publica só em 127.0.0.1.
+      ENDERECO: 0.0.0.0
+      LLM_BASE_URL: ${LLM_BASE_URL:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      EMBEDDING_BASE_URL: ${EMBEDDING_BASE_URL:-}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-}
+      SERPER_API_KEY: ${SERPER_API_KEY:-}
+      LIMITE_POR_MINUTO: ${LIMITE_POR_MINUTO:-}
+      ORCAMENTO_DIARIO_DE_TOKENS: ${ORCAMENTO_DIARIO_DE_TOKENS:-}
+      LANGFUSE_BASE_URL: ${LANGFUSE_BASE_URL:-}
+      LANGFUSE_PUBLIC_KEY: ${LANGFUSE_PUBLIC_KEY:-}
+      LANGFUSE_SECRET_KEY: ${LANGFUSE_SECRET_KEY:-}
+    ports: ['127.0.0.1:4221:4221']
+    depends_on:
+      banco: { condition: service_healthy }
+    mem_limit: 384m
+
+  prometheus:
+    image: prom/prometheus:v3.13.7
+    container_name: rag-corretivo-prometheus
+    profiles: [observabilidade]
+    volumes: ['./observabilidade/prometheus.yml:/etc/prometheus/prometheus.yml:ro']
+    ports: ['127.0.0.1:4222:9090']
+    mem_limit: 200m
+
+  grafana:
+    image: grafana/grafana:13.0.16
+    container_name: rag-corretivo-grafana
+    profiles: [observabilidade]
+    environment:
+      # Só abre em 127.0.0.1 e só mostra gráfico: entra sem senha, sem poder editar.
+      GF_AUTH_ANONYMOUS_ENABLED: 'true'
+      GF_AUTH_DISABLE_LOGIN_FORM: 'true'
+      GF_ANALYTICS_REPORTING_ENABLED: 'false'
+      GF_ANALYTICS_CHECK_FOR_UPDATES: 'false'
+      GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES: 'false'
+      GF_PLUGINS_PREINSTALL_DISABLED: 'true'
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /etc/grafana/paineis/rag-corretivo.json
+    volumes:
+      - ./observabilidade/grafana/fontes:/etc/grafana/provisioning/datasources:ro
+      - ./observabilidade/grafana/alertas:/etc/grafana/provisioning/alerting:ro
+      - ./observabilidade/grafana/paineis.yml:/etc/grafana/provisioning/dashboards/paineis.yml:ro
+      - ./observabilidade/grafana/paineis:/etc/grafana/paineis:ro
+    ports: ['127.0.0.1:4223:3000']
+    mem_limit: 400m
+
+volumes:
+  rag-corretivo-banco:
+    name: rag-corretivo-banco

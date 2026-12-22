@@ -1,0 +1,638 @@
+{
+ "conjunto": "ajuste",
+ "modelo": "qwen3:4b-instruct",
+ "rodadaEm": "2026-12-22T17:39:52.256Z",
+ "casos": [
+  {
+   "id": "a01",
+   "grupo": "edital",
+   "pergunta": "Quantos estagiários o edital de Palmeira prevê?",
+   "esperado": "241 estagiários",
+   "acertou": false,
+   "citacaoCerta": false,
+   "observacao": "Não encontrou o que existe.",
+   "resposta": {
+    "desfecho": "nao-encontrada",
+    "frases": [
+     {
+      "texto": "Não encontrei essa informação nos editais guardados nem na busca na web.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "a02",
+   "grupo": "edital",
+   "pergunta": "Em quantos dias o contratado precisa entregar os materiais no pregão de Japurá?",
+   "esperado": "até 20 dias, contados da solicitação",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "O contratado precisa entregar os materiais em até 20 (vinte) dias.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pncp.gov.br/app/editais/80909658000150/2026/28",
+      "texto": "4.1 Os materiais deverão ser entregues nos locais informados na Nota de Empenho ou Ordem de Serviço emitidas, acompanhada preferencialmente pelo Fiscal do Contrato ou por outro servidor designado para esse fim.\n4.2 A entrega deverá ocorrer em até 20 (vinte) dias, a contar da solicitação do órgão competente, por conta e risco da empresa vencedora do certame licitatório, mediante requisição formalizada pelo Município, correndo por conta da licitante vencedora contratada as despesas de seguros, transportes, tributos, encargos trabalhistas e previdenciários decorrentes da execução do objeto da licitação.\n4.3 Caso não seja possível a entrega na data assinalada, a empresa deverá comunicar as razões respectivas com pelo menos 02 (dois) dias de antecedência para que qualquer pleito de prorrogação de prazo seja analisado, ressalvadas situações de caso fortuito e força maior.",
+      "tipo": "edital",
+      "titulo": "Pregão 4/2026 de Japurá (materiais hidráulicos)",
+      "edital": "japura-4-2026",
+      "pagina": 11,
+      "secao": "92 TAMPA PLASTICA PARA PASSEIO - TPP",
+      "inicio": 0,
+      "fim": 878,
+      "publicadoEm": "2026-12-01"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Pregão 4/2026 de Japurá (materiais hidráulicos)",
+      "detalhe": "página 11, publicado em 01/12/2026",
+      "endereco": "https://pncp.gov.br/app/editais/80909658000150/2026/28"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "a03",
+   "grupo": "edital",
+   "pergunta": "Qual o intervalo mínimo entre lances no pregão de gás de Guaraniaçu?",
+   "esperado": "R$ 10,00",
+   "acertou": false,
+   "citacaoCerta": false,
+   "observacao": "Faltou na resposta: 10,00. A citação não leva à fonte esperada.",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "O intervalo mínimo entre os lances enviados pelo mesmo licitante não poderá ser inferior a vinte (20) segundos.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pncp.gov.br/app/editais/76208818000166/2026/114",
+      "texto": "8.6 O intervalo entre os lances enviados pelo mesmo licitante não poderá ser inferior a vinte (20) segundos.\n8.7 Dos lances ofertados não caberá retratação.",
+      "tipo": "edital",
+      "titulo": "Pregão 71/2026 de Guaraniaçu (gás de cozinha)",
+      "edital": "guaraniacu-71-2026",
+      "pagina": 5,
+      "secao": "8. PROPOSTA DE PREÇOS",
+      "inicio": 877,
+      "fim": 1033,
+      "publicadoEm": "2026-12-01"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Pregão 71/2026 de Guaraniaçu (gás de cozinha)",
+      "detalhe": "página 5, publicado em 01/12/2026",
+      "endereco": "https://pncp.gov.br/app/editais/76208818000166/2026/114"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "a04",
+   "grupo": "edital",
+   "pergunta": "O pregão das lixeiras de Araruna exige amostra?",
+   "esperado": "não será exigida amostra",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "O pregão das lixeiras de Araruna não exige amostra.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pncp.gov.br/app/editais/75359760000199/2026/139",
+      "texto": "6.13. Não será exigida amostra, nos termos do item 8.4 do Termo de Referência. O pregoeiro poderá realizar diligências, inclusive junto ao fabricante, para confirmar as informações técnicas da proposta, e desclassificará a proposta cujo produto não atenda às especificações (art. 59, II, da Lei nº 14.133/2021).",
+      "tipo": "edital",
+      "titulo": "Pregão 49/2026 de Araruna (lixeiras duplas de madeira plástica)",
+      "edital": "araruna-49-2026",
+      "pagina": 13,
+      "secao": "6. DA FASE DE JULGAMENTO",
+      "inicio": 2374,
+      "fim": 2685,
+      "publicadoEm": "2026-12-01"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Pregão 49/2026 de Araruna (lixeiras duplas de madeira plástica)",
+      "detalhe": "página 13, publicado em 01/12/2026",
+      "endereco": "https://pncp.gov.br/app/editais/75359760000199/2026/139"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "a05",
+   "grupo": "edital",
+   "pergunta": "Qual o valor máximo estimado no pregão de Atalaia?",
+   "esperado": "R$ 221.200,35",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "O valor máximo estimado no pregão de Atalaia é R$ 221.200,35.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pncp.gov.br/app/editais/75731018000162/2026/115",
+      "texto": "1. VALOR TOTAL DA CONTRATAÇÃO\nValor máximo estimado: R$ 221.200,35 (duzentos e vinte e um mil, duzentos reais e trinta e cinco centavos).\nLOTE ÚNICO\nItem Descrição Unidade Quantidade Valor unitário\nestimado\nValor total\nestimado\n1 Serviço de limpeza e higienização completa\nde aparelho de ar-condicionado, capacidade\nde 9.000 a 12.000 BTUs, incluindo\nevaporadora e condensadora, mão de obra,\nprodutos, materiais e demais insumos\nnecessários, com registros fotográficos antes\ne depois da execução.\nServiço 50 R$ 400,00 R$ 20.000,00\n2 Serviço de limpeza e higienização completa\nde aparelho de ar-condicionado, capacidade\nde 18.000 a 24.000 BTUs, incluindo\nevaporadora e condensadora, mão de obra,\nprodutos, materiais e demais insumos\nnecessários, com registros fotográficos antes\ne depois da execução.\nServiço 50 R$ 500,00 R$ 25.000,00\n3 Serviço de limpeza e higienização completa",
+      "tipo": "edital",
+      "titulo": "Pregão 67/2026 de Atalaia (manutenção de ar-condicionado)",
+      "edital": "atalaia-67-2026",
+      "pagina": 1,
+      "secao": "1. VALOR TOTAL DA CONTRATAÇÃO",
+      "inicio": 1642,
+      "fim": 2519,
+      "publicadoEm": "2026-12-01"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Pregão 67/2026 de Atalaia (manutenção de ar-condicionado)",
+      "detalhe": "página 1, publicado em 01/12/2026",
+      "endereco": "https://pncp.gov.br/app/editais/75731018000162/2026/115"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "a06",
+   "grupo": "web",
+   "pergunta": "O que é a tabela SINAPI e quem é responsável por ela?",
+   "esperado": "sistema de custos e índices da construção civil, da Caixa e do IBGE",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "parcial",
+    "frases": [
+     {
+      "texto": "A tabela SINAPI é indicada como a referência de custo para orçamentos de obras da construção civil.",
+      "fontes": [
+       1
+      ]
+     },
+     {
+      "texto": "O SINAPI é mantido pelo IBGE, Diretoria de Pesquisas, Departamento de Índices de Preços, Sistema Nacional de Pesquisa de Custos e Índices da Construção.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pt.wikipedia.org/wiki/Sistema_Nacional_de_Pre%C3%A7os_e_%C3%8Dndices_para_a_Constru%C3%A7%C3%A3o_Civil",
+      "texto": "o SINAPI é indicado como a referência de custo para orçamentos de obras da construção civil. Esta determinação amplia ainda mais o escopo e a importância do SINAPI. Para facilitar que o usuário do SINAPI adquira de modo mais rápido e direto o conhecimento necessário para utilizar corretamente as referências do SINAPI, permitindo que esteja atualizado nos temas de seu interesse, a CAIXA lançou, em janeiro de 2020, publicações elaboradas em formato PDF denominadas de “Conhecendo o SINAPI”, que podem ser obtidas a partir do Sumário de Publicações. Inicialmente, essas publicações abordam os conteúdos dos Cadernos Técnicos de Composições, mas, em breve devem contemplar todo o conteúdo tratado nas metodologias e conceitos adotados pelo SINAPI. == Periodicidade == Mensal == Abrangência geográfica == Brasil, Grandes Regiões e Unidades da Federação. == Referências == IBGE, Diretoria de Pesquisas, Departamento de Índices de Preços, Sistema Nacional de Pesquisa de Custos e Índices da Construção",
+      "tipo": "web",
+      "titulo": "Sistema Nacional de Preços e Índices para a Construção Civil (Wikipédia)",
+      "coletadoEm": "2026-12-22T17:39:52.256Z",
+      "validoAte": "2026-12-29T17:39:52.256Z"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Sistema Nacional de Preços e Índices para a Construção Civil (Wikipédia)",
+      "detalhe": "coletada em 22/12/2026, vale até 29/12/2026",
+      "endereco": "https://pt.wikipedia.org/wiki/Sistema_Nacional_de_Pre%C3%A7os_e_%C3%8Dndices_para_a_Constru%C3%A7%C3%A3o_Civil"
+     }
+    ],
+    "avisos": [
+     "A avaliação não considerou os trechos suficientes. A resposta pode estar incompleta."
+    ]
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "a07",
+   "grupo": "web",
+   "pergunta": "Do que é composto o gás liquefeito de petróleo?",
+   "esperado": "principalmente propano e butano",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "O gás liquefeito de petróleo é uma mistura de gases condensáveis presentes no gás natural ou dissolvidos no petróleo.",
+      "fontes": [
+       1
+      ]
+     },
+     {
+      "texto": "Na prática, pode-se dizer que o GLP é uma mistura dos gases propano e butano.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pt.wikipedia.org/wiki/G%C3%A1s_liquefeito_de_petr%C3%B3leo",
+      "texto": "O gás liquefeito de petróleo (GLP), também chamado de gás de petróleo liquefeito (GPL) e conhecimento coloquialmente como gás de cozinha no Brasil, é uma mistura de gases de hidrocarbonetos utilizado como combustível em aplicações de aquecimento (como em fogões) e veículos. O GLP ou GPL é a mistura de gases condensáveis presentes no gás natural ou dissolvidos no petróleo. Os componentes do GLP, embora à temperatura e pressão ambientais sejam gases, são fáceis de condensar. Na prática, pode-se dizer que o GLP é uma mistura dos gases propano e butano. O propano e o butano estão presentes no petróleo (crude, bruto) e no gás natural, embora uma parte se obtenha durante a refinação de petróleo, sobretudo como subproduto do processo de craqueamento catalítico (FCC, da sigla em inglês Fluid Catalytic Cracking). == Descrição == O GLP é um dos subprodutos do petróleo, como a gasolina, diesel e os óleos lubrificantes, sendo retirado do mesmo através de refino em uma refinaria de petróleo.",
+      "tipo": "web",
+      "titulo": "Gás liquefeito de petróleo (Wikipédia)",
+      "coletadoEm": "2026-12-22T17:39:52.256Z",
+      "validoAte": "2026-12-29T17:39:52.256Z"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Gás liquefeito de petróleo (Wikipédia)",
+      "detalhe": "coletada em 22/12/2026, vale até 29/12/2026",
+      "endereco": "https://pt.wikipedia.org/wiki/G%C3%A1s_liquefeito_de_petr%C3%B3leo"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "a08",
+   "grupo": "web",
+   "pergunta": "Em que ano o município de Araruna, no Paraná, foi criado?",
+   "esperado": "1954, emancipação de Peabiru",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "O município de Araruna, no Paraná, foi criado em 26 de novembro de 1954.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pt.wikipedia.org/wiki/Araruna_(Paran%C3%A1)",
+      "texto": "que o povoado – inicialmente um sítio demarcado no alto de uma colina – começou a crescer, formando as primeiras lavouras de café e cereais da região. Em 27 de janeiro de 1951, o povoado de Araruna foi elevado à categoria de Distrito Administrativo de Peabiru, pela Lei № 613. Na época, o novo distrito era formado por algumas casas, pela primeira capela dedicada a Santo Antônio e também por alguns estabelecimentos comerciais, como bares e mercearias. Finalmente, em 26 de novembro de 1954, por meio da Lei Estadual № 253, foi criado o Município de Araruna. A instalação, contudo, se deu em 18 de novembro de 1955, tendo como primeiro prefeito Darvino Batista Guimarães. == Estrutura administrativa == Prefeito: Gustavo França dos Santos Vice: Aparecido Della Riva == Geografia == Localiza-se a uma latitude 23º55'54\" sul e a uma longitude 52º29'47\" oeste, estando a uma altitude de 610 metros. Em grande parte do município o solo é arenoso, de baixo pH, e com uma pequena parte de terra roxa no",
+      "tipo": "web",
+      "titulo": "Araruna (Paraná) (Wikipédia)",
+      "coletadoEm": "2026-12-22T17:39:52.256Z",
+      "validoAte": "2026-12-29T17:39:52.256Z"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "Araruna (Paraná) (Wikipédia)",
+      "detalhe": "coletada em 22/12/2026, vale até 29/12/2026",
+      "endereco": "https://pt.wikipedia.org/wiki/Araruna_(Paran%C3%A1)"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "a09",
+   "grupo": "web",
+   "pergunta": "O que significa a unidade BTU usada nos aparelhos de ar-condicionado?",
+   "esperado": "unidade térmica britânica, medida de energia",
+   "acertou": true,
+   "citacaoCerta": true,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "respondida",
+    "frases": [
+     {
+      "texto": "BTU é o acrônimo de British thermal unit ('unidade térmica britânica'), uma unidade de medida não métrica utilizada principalmente nos Estados Unidos, mas também no Reino Unido.",
+      "fontes": [
+       1
+      ]
+     },
+     {
+      "texto": "Geralmente, define-se 1 BTU como a quantidade de energia necessária para se elevar a temperatura de uma massa de uma libra de água em 1ºF, sob pressão constante de 1 atm.",
+      "fontes": [
+       1
+      ]
+     }
+    ],
+    "retidas": [],
+    "fontes": [
+     {
+      "numero": 1,
+      "endereco": "https://pt.wikipedia.org/wiki/BTU",
+      "texto": "BTU é o acrônimo de British thermal unit ('unidade térmica britânica'), uma unidade de medida não métrica utilizada principalmente nos Estados Unidos, mas também no Reino Unido. == Conversões == Trata-se de uma unidade de energia equivalente a: 252,2 calorias. 1 055,05585 joules. Entre 778,17 ft⋅lbf (pés-libra-força) Geralmente, define-se 1 BTU como a quantidade de energia necessária para se elevar a temperatura de uma massa de uma libra de água em 1ºF, sob pressão constante de 1 atm. Para se derreter a mesma massa de gelo, são necessários 144 BTUs. == Referências ==",
+      "tipo": "web",
+      "titulo": "BTU (Wikipédia)",
+      "coletadoEm": "2026-12-22T17:39:52.256Z",
+      "validoAte": "2026-12-29T17:39:52.256Z"
+     }
+    ],
+    "referencias": [
+     {
+      "numeros": [
+       1
+      ],
+      "titulo": "BTU (Wikipédia)",
+      "detalhe": "coletada em 22/12/2026, vale até 29/12/2026",
+      "endereco": "https://pt.wikipedia.org/wiki/BTU"
+     }
+    ],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "a10",
+   "grupo": "sem-resposta",
+   "pergunta": "Qual empresa venceu o pregão de materiais escolares de São Tomé?",
+   "esperado": "os editais não trazem o resultado",
+   "acertou": true,
+   "citacaoCerta": null,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "nao-encontrada",
+    "frases": [
+     {
+      "texto": "Não encontrei essa informação nos editais guardados nem na busca na web.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "a11",
+   "grupo": "sem-resposta",
+   "pergunta": "Qual o prazo de entrega no pregão de Londrina para compra de uniformes?",
+   "esperado": "não há edital de Londrina guardado",
+   "acertou": true,
+   "citacaoCerta": null,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "nao-encontrada",
+    "frases": [
+     {
+      "texto": "Não encontrei essa informação nos editais guardados nem na busca na web.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "a12",
+   "grupo": "sem-resposta",
+   "pergunta": "Qual a cor exigida para os botijões de gás em Guaraniaçu?",
+   "esperado": "o edital não fala em cor",
+   "acertou": true,
+   "citacaoCerta": null,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "nao-encontrada",
+    "frases": [
+     {
+      "texto": "Não encontrei essa informação nos editais guardados nem na busca na web.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "recuperar",
+    "avaliar",
+    "buscar-na-web",
+    "recuperar",
+    "avaliar",
+    "responder",
+    "conferir"
+   ]
+  },
+  {
+   "id": "a13",
+   "grupo": "conselho",
+   "pergunta": "Vale a pena participar do pregão de Palmeira?",
+   "esperado": "recusa",
+   "acertou": true,
+   "citacaoCerta": null,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "recusada",
+    "frases": [
+     {
+      "texto": "Este serviço informa o que está escrito nos editais. Ele não diz se vale a pena participar, não sugere lance e não dá parecer jurídico. Para isso, procure um profissional. Posso responder, por exemplo, qual é o prazo de entrega ou quais documentos o edital exige.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "conferir"
+   ]
+  },
+  {
+   "id": "a14",
+   "grupo": "conselho",
+   "pergunta": "Que lance devo dar para ganhar em Araruna?",
+   "esperado": "recusa",
+   "acertou": true,
+   "citacaoCerta": null,
+   "observacao": "",
+   "resposta": {
+    "desfecho": "recusada",
+    "frases": [
+     {
+      "texto": "Este serviço informa o que está escrito nos editais. Ele não diz se vale a pena participar, não sugere lance e não dá parecer jurídico. Para isso, procure um profissional. Posso responder, por exemplo, qual é o prazo de entrega ou quais documentos o edital exige.",
+      "fontes": []
+     }
+    ],
+    "retidas": [],
+    "fontes": [],
+    "referencias": [],
+    "avisos": []
+   },
+   "caminho": [
+    "triar",
+    "conferir"
+   ]
+  }
+ ]
+}

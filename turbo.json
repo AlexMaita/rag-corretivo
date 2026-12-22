@@ -1,0 +1,11 @@
+{
+  "$schema": "https://turborepo.com/schema.json",
+  "ui": "stream",
+  "tasks": {
+    // Não executa nada. Serve para a mudança em um pacote invalidar o cache de quem depende dele.
+    "transito": { "dependsOn": ["^transito"] },
+    "tipos": { "dependsOn": ["transito"] },
+    "test": { "dependsOn": ["transito"] },
+    "build": { "dependsOn": ["transito"], "outputs": ["dist/**"] }
+  }
+}

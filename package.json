@@ -1,0 +1,45 @@
+{
+  "name": "rag-corretivo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Perguntas sobre editais públicos com citação de página: o sistema avalia se o que achou basta e, se não, corrige a busca pela web.",
+  "license": "MIT",
+  "author": "Alex Maita",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "npm@11.9.0",
+  "workspaces": [
+    "pacotes/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "tela": "node --env-file-if-exists=.env apps/api/src/ligar.ts",
+    "mcp": "node --env-file-if-exists=.env apps/api/src/mcp-stdio.ts",
+    "dados:baixar": "node pacotes/corpus/src/baixar.ts",
+    "dados:vetores": "node --env-file-if-exists=.env pacotes/corpus/src/vetorizar.ts",
+    "gravar": "node --env-file-if-exists=.env apps/api/src/gravar.ts",
+    "avaliar": "node --env-file-if-exists=.env apps/avaliacao/src/avaliar.ts",
+    "fontes": "node apps/avaliacao/src/fontes.ts",
+    "tipos": "turbo run tipos --concurrency=1",
+    "test": "turbo run test --concurrency=1",
+    "test:integracao": "vitest run --root pacotes/banco --config vitest.integracao.ts",
+    "build": "turbo run build",
+    "e2e": "npm run e2e -w @rag/web"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.6.0",
+    "@types/node": "24.19.5",
+    "@types/pg": "8.23.1",
+    "drizzle-kit": "0.31.11",
+    "turbo": "2.11.17",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  },
+  "overrides": {
+    "@esbuild-kit/core-utils": {
+      "esbuild": "0.25.12"
+    }
+  }
+}
