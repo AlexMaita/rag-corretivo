@@ -12,8 +12,9 @@ let acervo: Acervo;
 beforeAll(async () => {
   conexao = await abrirPglite();
   acervo = await povoar(conexao);
-});
-afterAll(() => conexao.fechar());
+  // O PGlite monta um banco inteiro na memória. Em máquina lenta, passa dos 10 s do padrão.
+}, 60_000);
+afterAll(() => conexao?.fechar());
 
 const consulta = { texto: 'pergunta', vetor: eixo(0), edital: null, agora: HOJE, limite: 2 };
 const daWeb = (id: string, validoAte: string) => ({
