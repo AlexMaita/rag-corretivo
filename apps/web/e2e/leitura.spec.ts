@@ -78,5 +78,8 @@ test('375 px não tem rolagem lateral', async ({ page }) => {
   for (const endereco of [null, '/avaliacao']) {
     if (endereco) await page.goto(endereco);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(375);
+    // Sem a Segoe UI, a letra do sistema pode ser mais larga.
+    await page.evaluate(() => (document.documentElement.style.fontFamily = 'Verdana, "DejaVu Sans"'));
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(375);
   }
 });

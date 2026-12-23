@@ -47,7 +47,7 @@
   .regua { flex-direction: column; border-bottom-width: 1px; border-left-width: 3px; }
   .regua > li { border-left: 0; border-top: 1px solid var(--linha); background: repeating-linear-gradient(var(--linha) 0 1px, transparent 1px 8px) 0 0 / 7px 100% no-repeat; }
   .regua > li:first-child { border-top: 0; }
-  .regua button, .regua > li:not(:has(button)) { display: grid; grid-template-columns: 7.5em 1fr max-content; gap: 8px; align-items: baseline; padding: 7px 10px 7px 18px; }
+  .regua button, .regua > li:not(:has(button)) { display: grid; grid-template-columns: minmax(0, 7.5em) 1fr max-content; gap: 8px; align-items: baseline; padding: 7px 10px 7px 18px; }
   .regua button[aria-pressed='true'] { box-shadow: inset 4px 0 0 var(--caneta); }
   .regua.vazia { display: none; }
 }

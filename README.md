@@ -163,7 +163,7 @@ O perfil de observabilidade também rodou. Depois de 30 perguntas seguidas com `
 - **Limite por minuto e orçamento diário ficam na memória do processo.** Com mais de uma instância, precisam ir para o banco.
 - **`docs/entrega.md` é um desenho.** A entrega canário e a reversão não foram executadas.
 - **Angular e versão do Node.** O comando `ng` do Angular 22 exige Node 24.15, e o computador usado tinha o 24.14. Os scripts chamam os mesmos construtores pelo `architect`, também oficial, que funciona nas duas versões.
-- **Sistemas.** Os 181 testes sem rede passaram no Windows 11 e no Linux (Node 24 em Alpine). Os de ponta a ponta e a avaliação rodaram só no Windows. O workflow do GitHub ainda não foi executado.
+- **Sistemas.** Os 181 testes sem rede passaram no Windows 11 e no Linux (Node 24 em Alpine). O GitHub Actions repete no Ubuntu esses testes, os de ponta a ponta, a integração e a avaliação.
 
 ## Dados
 
